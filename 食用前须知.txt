@@ -4,6 +4,13 @@
 继上次打赌chanstin小朋友输了之后，作者选择在此给该小朋友一次力挽狂澜的机会。
 能不能赢我就看你的游戏操作水平了！！！
 
+以下不同的账户邮箱代理窗口都可能会不一致，请修改成自己相应的数据
+python -m pip install pygame                      //安装python的游戏库
+git config --global user.name "yillan"            //连接GitHub账户名
+git config --global user.email 1287903040@qq.com  //连接GitHub账户邮箱
+git config --global http.proxy 127.0.0.1:7897     //连接HTTP的代理窗口
+git config --global https.proxy 127.0.0.1:7897    //连接HTTPS的代理窗口
+
 最后！我想说游戏里没超过我太正常啦！！！
 就借此项目希望未来我们还有很多这样子的交流的机会吧，一起学习一起成长
 也希望通过这个可以让你没那么焦虑，压力不要太大，希望你可以开开心心的学习
